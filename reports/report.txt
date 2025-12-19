@@ -1,0 +1,19 @@
+QuickTriage Report
+Generated on: 2025-11-17 11:10:08
+
+=== System Information ===
+Hostname: DESKTOP-H0DDSET
+IP Address: 10.253.188.142
+Operating System: Windows 10
+Architecture: AMD64
+Processor: Intel64 Family 6 Model 94 Stepping 3, GenuineIntel
+System Uptime: 16 days, 16:24:54
+Logged-in Users:
+ - DELL (since 2025-11-16 23:03:48)
+
+=== Suspicious Processes ===
+No suspicious processes found.
+=== Login Timeline ===
+DELL logged in at 2025-11-16 23:03:48
+
+=== Network Connections ===

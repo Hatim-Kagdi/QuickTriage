@@ -1,0 +1,19 @@
+QuickTriage Report
+Generated on: 2025-11-15 20:45:00
+
+=== System Information ===
+Hostname: LAPTOP-XYZ
+IP Address: 192.168.1.5
+Operating System: Windows 10
+Architecture: AMD64
+Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz
+System Uptime: 2 days, 4:32:15
+Logged-in Users:
+ - Hatim (since 2025-11-13 16:12:00)
+
+=== Suspicious Processes ===
+- weird.exe (PID: 1234)
+  Path: C:\Users\Hatim\Downloads\weird.exe
+  Hash: 44d88612fea8a8f36de82e1278abb02f
+
+=== End of Report ===
